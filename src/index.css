@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base “Dark Indigo” */
+@layer base {
+  html, body, #root {
+    @apply h-full;
+  }
+  body {
+    @apply bg-bg text-text;
+    background-image:
+      radial-gradient(1200px 600px at 0% 0%, #1a1e35 0%, transparent 60%),
+      radial-gradient(1000px 500px at 100% 0%, #1b1f39 0%, transparent 60%),
+      radial-gradient(1000px 500px at 50% 100%, #11142a 0%, transparent 60%);
+  }
+}
+
+/* Tokens de componente */
+@layer components {
+  .card {
+    @apply rounded-xl2 border border-border bg-surface shadow-soft;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2 font-medium text-white transition
+           hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-ring/60 active:scale-[0.99];
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 rounded-xl border border-border bg-surface px-4 py-2 text-text/90
+           hover:bg-white/5 focus:outline-none focus:ring-2 focus:ring-ring/60;
+  }
+  .table {
+    @apply w-full text-sm;
+  }
+  .thead {
+    @apply sticky top-0 bg-surface/80 backdrop-blur border-b border-border;
+  }
+  .th {
+    @apply p-3 text-left text-muted font-semibold;
+  }
+  .td {
+    @apply p-3 align-top;
+  }
+  .row {
+    @apply border-b border-border/60 hover:bg-white/5 transition;
+  }
+  .select {
+    @apply rounded-lg border border-border bg-surface px-3 py-2 text-text
+           focus:outline-none focus:ring-2 focus:ring-ring/60;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-md bg-white/5 px-2 py-0.5 text-xs text-muted border border-border;
+  }
+}
